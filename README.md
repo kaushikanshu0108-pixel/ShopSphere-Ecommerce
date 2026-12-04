@@ -1,5 +1,7 @@
 # ShopSphere — Full-Stack E-Commerce Capstone
 
+deployment link - https://shop-sphere-ecommerce-blond.vercel.app
+
 ShopSphere is a MERN-style e-commerce demo with a React + Vite storefront, Express REST API, MongoDB/Mongoose persistence, JWT authentication, customer and admin areas, product catalogue, cart, wishlist, address book, simulated checkout, order history, reviews and admin inventory tools.
 
 ## What is included
